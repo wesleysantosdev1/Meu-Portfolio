@@ -19,7 +19,7 @@ menuHamburguer.addEventListener('click', () => {
 
 // Efeito de digitação
 const typingElement = document.querySelector('.typing');
-const words = ['Front-end', 'Mobile', 'React', 'TypeScript'];
+const words = [' de Software', 'Mobile', 'JavaScript', 'TypeScript'];
 let wordIndex = 0;
 let charIndex = 0;
 let isDeleting = false;
